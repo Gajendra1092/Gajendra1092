@@ -36,10 +36,10 @@
 </p>
 
 <!--GitHub Contribution Graph-->
-<h2 align="center">🌱 My Contribution Graph 🌱</h2>
+<!-- <h2 align="center">🌱 My Contribution Graph 🌱</h2>
 <p align="center">
   <img src="https://ghchart.rshah.org/40D0E4/Gajendra1092" alt="Gajendra1092's Github Contribution Graph" />
-</p> -->
+</p> --> -->
 
 <!--Dynamic Quote card updated everyday at 12 PM--> 
 <h2 align="center">🌟 Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
